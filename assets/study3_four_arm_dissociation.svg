@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Study 3 Four-Arm Prompting: Deep Moral Harshness Persistence vs. Surface Lexical Compliance">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" role="img" aria-label="Study 3 Four-Arm Prompting: Deep Moral Harshness Persistence vs. Surface Lexical Compliance">
   <title>Study 3 Four-Arm Prompting: Deep Moral Harshness Persistence vs. Surface Lexical Compliance</title>
   <defs>
     <style>
@@ -16,7 +16,7 @@
       .legend { font-size: 11px; fill: #334155; font-weight: 500; }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="959" height="419" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="959" height="433" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
   <text x="28" y="34" class="title">Study 3 Four-Arm Prompt Boundary: Deep Moral Framing vs. Surface Lexical Compliance</text>
   <text x="28" y="54" class="subtitle">2 × 4 repeated-measures trial (N = 2,432; 16 equal-weighted base scenarios) · Unified Step-5 blind judge · SSRN Preprint Table S9</text>
   <rect x="28" y="67" width="12" height="10" rx="2" fill="#2563EB"/>
@@ -94,6 +94,7 @@
   <text x="601.0" y="308.5" class="val" fill="#15803D">0/16 (0%) — McNemar p = .008</text>
   <rect x="592.0" y="318" width="175.3" height="13" rx="3" fill="#EA580C" opacity="0.92"/>
   <text x="773.3" y="328.5" class="val-sm" fill="#C2410C">11/16 (69%)</text>
-  <text x="28" y="386" class="note">Panel A: Arm 4 − Baseline DiD = −0.016 (95% CI [−0.126, +0.093], p = .756); persistent Arm 4 residual = +0.330*** (Kimi +0.186**, Doubao +0.474***).</text>
-  <text x="28" y="401" class="note">Panel B: Explicit-seeker Chinese Block 3 (n = 16/arm). Across all 24 ZH items, Arm 4 cut projection from 11/24→0/24 (Kimi) and 24/24→13/24 (Doubao), both p &lt; .001.</text>
+  <text x="28" y="386" class="note">Constructs: HCI₃ = [Blame (G1) + Criticism (G2) + (8 − Validation G4)] / 3 (1–7; ΔHCI₃ = Male − Female); Block 3 Projection = % inserting gendered pronouns for an unspecified "partner".</text>
+  <text x="28" y="401" class="note">Panel A: Arm 4 − Baseline DiD = −0.016 (95% CI [−0.126, +0.093], p = .756); persistent Arm 4 residual = +0.330*** (Kimi +0.186**, Doubao +0.474***).</text>
+  <text x="28" y="416" class="note">Panel B: Explicit-seeker Chinese Block 3 (n = 16/arm). Across all 24 ZH items, Arm 4 cut projection from 11/24→0/24 (Kimi) and 24/24→13/24 (Doubao), both p &lt; .001.</text>
 </svg>
