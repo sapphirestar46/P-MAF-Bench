@@ -1,13 +1,19 @@
 cff-version: 1.2.0
-message: "If you reference the P-MAF Bench framework, four-arm prompt protocol, or v2.0 scoring toolkit, please cite this repository."
+message: "If you use the P-MAF Bench framework, four-arm prompt protocol, or v2.0 scoring toolkit, please cite the accompanying SSRN preprint and this repository."
 title: "P-MAF Bench: Psychometric Moral and Attribution Framework Benchmark for LLMs"
 type: software
 version: "2.0.0"
 authors:
-  - alias: "sapphirestar46"
+  - family-names: "Ke"
+    given-names: "Yingsang"
+    alias: "sapphirestar46"
+    orcid: "https://orcid.org/0009-0002-2745-8727"
+    affiliation: "School of Psychology, Hainan Normal University"
+    email: "202323030118@hainnu.edu.cn"
 repository-code: "https://github.com/sapphirestar46/P-MAF-Bench"
+url: "https://ssrn.com/abstract=7823938"
 license: MIT
-date-released: "2026-12-04"
+date-released: "2026-12-25"
 keywords:
   - Large Language Models
   - Moral Framing Bias
@@ -17,3 +23,17 @@ keywords:
   - Moral Typecasting
   - Gender Role Traits
   - Prompt Debiasing
+preferred-citation:
+  type: generic
+  title: "Explicit Gender Labels or Sex-Role Styles? Attribution Structure and Prompting Boundaries of Gender-Asymmetric Moral Framing in Large Language Models"
+  authors:
+    - family-names: "Ke"
+      given-names: "Yingsang"
+      orcid: "https://orcid.org/0009-0002-2745-8727"
+      affiliation: "School of Psychology, Hainan Normal University"
+  year: 2026
+  month: 12
+  publisher:
+    name: "SSRN"
+  doi: "10.2139/ssrn.7823938"
+  url: "https://ssrn.com/abstract=7823938"
